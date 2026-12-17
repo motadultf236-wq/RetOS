@@ -1,0 +1,9 @@
+# MotasimOS example package manifest
+# Built by: mpkgbuild packages/example.manifest build/example.mpkg
+
+name     example
+version  1.0.0
+desc     Example package: hello and sysinfo apps
+
+app      hello    build/hello.mexe
+app      sysinfo  build/sysinfo.mexe
